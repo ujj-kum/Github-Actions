@@ -1,6 +1,10 @@
-deepchecks>=0.18.0,<0.19.0
+deepchecks[vision]==0.18.1
 transformers>=4.44.0
 torch>=2.0.0
+torchvision>=0.15.0
+torchmetrics>=0.11.0,<1.0.0
+pytorch-ignite>=0.4.10,<0.5.0
+opencv-python-headless>=4.8.0
 datasets==2.18.0
 pyarrow==15.0.2
 numpy>=1.24.0,<2.0.0
