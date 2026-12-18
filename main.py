@@ -1,7 +1,6 @@
 import io
 from typing import Annotated
 
-
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from PIL import Image
 from transformers import pipeline
