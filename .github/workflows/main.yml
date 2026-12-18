@@ -108,7 +108,7 @@ jobs:
         run: |
           set -euo pipefail
           aws ecs describe-task-definition \
-            --task-definition "${TASK_DEFINITION_FAMILY}" \
+            --task-definition "${TASK_DEFINITION}" \
             --query 'taskDefinition' > task-definition.json
 
       - name: Render task definition with :latest image
